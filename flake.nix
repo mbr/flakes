@@ -16,6 +16,7 @@
 
           ## Next steps (recommended)
 
+          * Restore script permissions with `chmod +x ./*.sh`.
           * Edit `Cargo.toml`
           * Add native build dependencies to `flake.nix` (if any)
           * (potentially) Change the pinned NixOS version, also in `flake.nix`.
